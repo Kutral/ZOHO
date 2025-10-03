@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            margin: 20px;
+        }
+        .form-container {
+            background-color: #ffffff;
+            padding: 20px;
+            border: 1px solid #ccc;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+        h4 {
+            color: #007bff;
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 5px;
+            margin-top: 25px;
+        }
+        .input-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        input, select {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ccc;
+            box-sizing: border-box; /* Important for 100% width */
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #007bff;
+            border: none;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="form-container">
+        <h2>Form - Details</h2>
+        <form id="onboardingForm">
+
+            <h4>Personal Details</h4>
+            <div class="input-group">
+                <label for="fullName">Full Name with Initial*</label>
+                <input type="text" id="fullName" name="fullName" required>
+            </div>
+            <div class="input-group">
+                <label for="email">Personal Email ID*</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="input-group">
+                <label for="mobile">Personal Mobile Number*</label>
+                <input type="tel" id="mobile" name="mobile" placeholder="10 digits" required pattern="[0-9]{10}" title="Please enter a 10-digit mobile number.">
+            </div>
+            <div class="input-group">
+                <label for="dob">DOB*</label>
+                <input type="date" id="dob" name="dob" required>
+            </div>
+            <div class="input-group">
+                <label for="bloodGroup">Blood Group*</label>
+                <select id="bloodGroup" name="bloodGroup" required>
+                    <option value="">-Select-</option>
+                    <option value="A+">A+</option>
+                    <option value="A-">A-</option>
+                    <option value="B+">B+</option>
+                    <option value="B-">B-</option>
+                    <option value="AB+">AB+</option>
+                    <option value="AB-">AB-</option>
+                    <option value="O+">O+</option>
+                    <option value="O-">O-</option>
+                </select>
+            </div>
+
+            <h4>Family & Emergency Contact</h4>
+            <div class="input-group">
+                <label for="fatherName">Father's Name*</label>
+                <input type="text" id="fatherName" name="fatherName" required>
+            </div>
+            <div class="input-group">
+                <label for="motherName">Mother's Name*</label>
+                <input type="text" id="motherName" name="motherName" required>
+            </div>
+            <div class="input-group">
+                <label for="parentMobile">Parent's Mobile Number*</label>
+                <input type="tel" id="parentMobile" name="parentMobile" required pattern="[0-9]{10}" title="Please enter a 10-digit mobile number.">
+            </div>
+            <div class="input-group">
+                <label for="emergencyContactPerson">Emergency Contact Person*</label>
+                <input type="text" id="emergencyContactPerson" name="emergencyContactPerson" required>
+            </div>
+            <div class="input-group">
+                <label for="emergencyRelationship">Emergency Contact Person Relationship*</label>
+                <input type="text" id="emergencyRelationship" name="emergencyRelationship" required>
+            </div>
+            <div class="input-group">
+                <label for="emergencyNumber">Emergency Contact Number*</label>
+                <input type="tel" id="emergencyNumber" name="emergencyNumber" placeholder="10 digits" required pattern="[0-9]{10}" title="Please enter a 10-digit mobile number.">
+            </div>
+
+            <h4>Present Address*</h4>
+            <div class="input-group">
+                <label for="presentAddress1">Address Line 1</label>
+                <input type="text" id="presentAddress1" name="presentAddress1" required>
+            </div>
+            <div class="input-group">
+                <label for="presentAddress2">Address Line 2</label>
+                <input type="text" id="presentAddress2" name="presentAddress2">
+            </div>
+            <div class="input-group">
+                <label for="presentCity">City / District</label>
+                <input type="text" id="presentCity" name="presentCity" required>
+            </div>
+            <div class="input-group">
+                <label for="presentState">State / Province</label>
+                <input type="text" id="presentState" name="presentState" required>
+            </div>
+            <div class="input-group">
+                <label for="presentPostal">Postal Code</label>
+                <input type="text" id="presentPostal" name="presentPostal" required pattern="[0-9]{6}" title="Please enter a 6-digit postal code.">
+            </div>
+            <div class="input-group">
+                <label for="presentCountry">Country</label>
+                <input type="text" id="presentCountry" name="presentCountry" value="India" required>
+            </div>
+
+            <h4>Permanent Address*</h4>
+            <div class="input-group">
+                <label for="permanentAddress1">Address Line 1</label>
+                <input type="text" id="permanentAddress1" name="permanentAddress1" required>
+            </div>
+            <div class="input-group">
+                <label for="permanentAddress2">Address Line 2</label>
+                <input type="text" id="permanentAddress2" name="permanentAddress2">
+            </div>
+            <div class="input-group">
+                <label for="permanentCity">City / District</label>
+                <input type="text" id="permanentCity" name="permanentCity" required>
+            </div>
+            <div class="input-group">
+                <label for="permanentState">State / Province</label>
+                <input type="text" id="permanentState" name="permanentState" required>
+            </div>
+            <div class="input-group">
+                <label for="permanentPostal">Postal Code</label>
+                <input type="text" id="permanentPostal" name="permanentPostal" required pattern="[0-9]{6}" title="Please enter a 6-digit postal code.">
+            </div>
+            <div class="input-group">
+                <label for="permanentCountry">Country</label>
+                <input type="text" id="permanentCountry" name="permanentCountry" value="India" required>
+            </div>
+
+            <h4>ID Proof</h4>
+            <div class="input-group">
+                <label for="aadhaarName">Name as per Aadhaar*</label>
+                <input type="text" id="aadhaarName" name="aadhaarName" required>
+            </div>
+            <div class="input-group">
+                <label for="aadhaarNumber">Aadhaar number*</label>
+                <input type="text" id="aadhaarNumber" name="aadhaarNumber" required pattern="[0-9]{12}" title="Please enter a 12-digit Aadhaar number.">
+            </div>
+            <div class="input-group">
+                <label for="panNumber">PAN Number*</label>
+                <input type="text" id="panNumber" name="panNumber" required pattern="[A-Z]{5}[0-9]{4}[A-Z]{1}" title="Please enter a valid PAN number (e.g., ABCDE1234F).">
+            </div>
+
+            <h4>Bank Details</h4>
+            <div class="input-group">
+                <label for="accountHolder">Bank Account Holder*</label>
+                <select id="accountHolder" name="accountHolder" required>
+                    <option value="">-Select-</option>
+                    <option value="Self">Self</option>
+                    <option value="Father">Father</option>
+                    <option value="Mother">Mother</option>
+                </select>
+            </div>
+            <div class="input-group">
+                <label for="bankName">Bank Name*</label>
+                <input type="text" id="bankName" name="bankName" required>
+            </div>
+            <div class="input-group">
+                <label for="accountNo">Bank Account No*</label>
+                <input type="text" id="accountNo" name="accountNo" required pattern="[0-9]{9,18}" title="Please enter a valid bank account number (9 to 18 digits).">
+            </div>
+            <div class="input-group">
+                <label for="ifsc">IFSC Code*</label>
+                <input type="text" id="ifsc" name="ifsc" required pattern="[A-Z]{4}0[A-Z0-9]{6}" title="Please enter a valid IFSC code.">
+            </div>
+            <div class="input-group">
+                <label for="bankFullName">Full Name as per the Bank details*</label>
+                <input type="text" id="bankFullName" name="bankFullName" required>
+            </div>
+
+            <h4>Educational Details</h4>
+            <div class="input-group">
+                <label for="qualification">Highest Educational Qualification*</label>
+                <input type="text" id="qualification" name="qualification" required>
+            </div>
+            <div class="input-group">
+                <label for="languageMedium">Medium Of Language*</label>
+                <select id="languageMedium" name="languageMedium" required>
+                    <option value="">-Select-</option>
+                    <option value="English">English</option>
+                    <option value="Tamil">Tamil</option>
+                    <option value="Hindi">Hindi</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+            <div class="input-group">
+                <label for="yearOfPassing">Year Of Passing*</label>
+                <input type="number" id="yearOfPassing" name="yearOfPassing" placeholder="YYYY" required min="1950" max="2099">
+            </div>
+            <div class="input-group">
+                <label for="collegeName">School / College Name*</label>
+                <input type="text" id="collegeName" name="collegeName" required>
+            </div>
+            <div class="input-group">
+                <label for="collegeLocation">School / College Location*</label>
+                <input type="text" id="collegeLocation" name="collegeLocation" required>
+            </div>
+
+            <button type="submit">Submit Details</button>
+        </form>
+    </div>
+
+</body>
+</html>
+

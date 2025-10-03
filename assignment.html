@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Assignment</title>
+</head>
+<body style="font-family: sans-serif; color: #333;">
+
+    <!-- Task 1: Webpage Layout (Header, Content, Footer) -->
+    <!-- This section creates a basic visual layout for the page. -->
+    <header style="background-color: #f0f0f0; padding: 20px; text-align: center;">
+        <h1>My Web Page</h1>
+    </header>
+
+    <main style="padding: 20px;">
+
+        <!-- Task 4: Self Introduction with Inline Styles -->
+        <!-- Here's a personal introduction using styles directly inside the HTML tags. -->
+        <section>
+            <h2 style="color: #005a9c;">About Me</h2>
+            <p style="font-size: 16px; line-height: 1.6;">
+                Hello! My name is Kutraleeswaran, and this is my webpage for the HTML assignment. I am learning web development and enjoy creating simple and clean web pages. I've included all the required elements in this single file.
+            </p>
+        </section>
+
+        <hr style="margin: 30px 0;">
+
+        <!-- Task 2: Table with Colspan, Rowspan, Cellspacing, and Cellpadding -->
+        <!-- This table demonstrates various features to organize data. -->
+        <section>
+            <h2>My Weekly Schedule</h2>
+            <table border="1" cellpadding="10" cellspacing="5" style="width: 100%; border-collapse: collapse;">
+                <caption style="padding: 10px; font-weight: bold;">A sample schedule</caption>
+                <tr style="background-color: #f2f2f2;">
+                    <th>Time</th>
+                    <th>Monday</th>
+                    <th>Tuesday</th>
+                    <th>Wednesday</th>
+                </tr>
+                <tr>
+                    <td>9 AM - 11 AM</td>
+                    <td>HTML Practice</td>
+                    <td>Team Meeting</td>
+                    <td>CSS Study</td>
+                </tr>
+                <tr>
+                    <td>11 AM - 1 PM</td>
+                    <td colspan="2">Project Work (Spans 2 columns)</td>
+                    <td>HTML Practice</td>
+                </tr>
+                <tr>
+                    <td>1 PM - 2 PM</td>
+                    <td rowspan="2" style="background-color: #e6f7ff;">Lunch Break (Spans 2 rows)</td>
+                    <td>Read Emails</td>
+                    <td>Read Emails</td>
+                </tr>
+                <tr>
+                    <td>2 PM - 4 PM</td>
+                    <td>CSS Study</td>
+                    <td>Project Work</td>
+                </tr>
+            </table>
+        </section>
+
+        <hr style="margin: 30px 0;">
+
+        <!-- Task 3: Inserting Images -->
+        <!-- This section shows how to add images with different attributes. -->
+        <section>
+            <h2>Image Gallery</h2>
+            <p>Here are three different images as required:</p>
+
+            <!-- Image 1: A standard image -->
+            <img 
+                src="https://images.pexels.com/photos/1779487/pexels-photo-1779487.jpeg?cs=srgb&dl=pexels-designecologist-1779487.jpg&fm=jpg" 
+                alt="A person working on a computer" 
+                width="300" 
+                height="200" 
+                title="This is a standard image."
+                style="margin-right: 10px;"
+            >
+
+            <!-- Image 2: A clickable image -->
+            <a href="https://zoho.com" target="_blank">
+                <img 
+                    src="https://w.media/wp-content/uploads/2022/11/Zoho-Corp-165822555616x9-1.webp" 
+                    alt="The Zoho logo on a building" 
+                    width="300" 
+                    height="200" 
+                    title="Click me to go to Zoho.com!"
+                    style="margin-right: 10px;"
+                >
+            </a>
+
+            <!-- Image 3: An image with lazy loading -->
+            <img 
+                src="https://www.2440media.com/sites/default/files/assets/images/blog/The%20Difference%20between%20Web%20Designer%2C%20Web%20Developer%2C%20and%20Web%20Programmer.jpg" 
+                alt="Web designer, developer, and programmer roles" 
+                width="300" 
+                height="200" 
+                title="This image loads only when you scroll to it."
+                loading="lazy"
+            >
+        </section>
+
+    </main>
+
+    <footer style="background-color: #f0f0f0; padding: 20px; text-align: center; margin-top: 30px;">
+        <p></p>
+    </footer>
+
+</body>
+</html>
+

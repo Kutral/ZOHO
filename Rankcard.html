@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veltech College - Student Rank Card</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .rank-card {
+            width: 100%;
+            max-width: 800px;
+            background-color: #ffffff;
+            border: 2px solid #003366;
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .header {
+            text-align: center;
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+        }
+
+        .header img {
+            width: 80px;
+            height: auto;
+            margin-bottom: 10px;
+        }
+
+        .header h1 {
+            color: #003366;
+            font-size: 24px;
+            margin: 0;
+            font-weight: bold;
+        }
+        
+        .header h2 {
+            color: #d9534f;
+            font-size: 20px;
+            margin: 5px 0 0 0;
+            font-weight: normal;
+        }
+
+        .student-details {
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+        
+        .student-details-table {
+            width: 100%;
+        }
+
+        .student-details-table td {
+            padding: 4px 0;
+        }
+        
+        .student-details-table .label {
+            font-weight: bold;
+            width: 150px;
+        }
+
+        .grades-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 25px;
+        }
+
+        .grades-table th, .grades-table td {
+            border: 1px solid #cccccc;
+            padding: 12px;
+            text-align: left;
+        }
+
+        .grades-table thead {
+            background-color: #003366;
+            color: #ffffff;
+        }
+
+        .grades-table th {
+            font-weight: bold;
+        }
+
+        .grades-table tbody tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        
+        .grades-table .result-pass {
+            color: #5cb85c;
+            font-weight: bold;
+        }
+        
+        .grades-table .result-fail {
+            color: #d9534f;
+            font-weight: bold;
+        }
+
+        .footer {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 2px solid #e0e0e0;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+        }
+
+        .footer p {
+            margin: 0;
+        }
+
+        .footer .signature {
+            text-align: right;
+            font-weight: bold;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="rank-card">
+        <div class="header">
+            <img src="https://placehold.co/100x100/003366/FFFFFF?text=VT" alt="Veltech College Logo">
+            <h1>Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science and Technology</h1>
+            <h2>Student Grade Card - Nov 2024 Examinations</h2>
+        </div>
+
+        <div class="student-details">
+             <table class="student-details-table">
+                <tr>
+                    <td class="label">Student Name</td>
+                    <td>: Kutraleeswaran</td>
+                </tr>
+                <tr>
+                    <td class="label">Registration No</td>
+                    <td>: VT12345678</td>
+                </tr>
+                <tr>
+                    <td class="label">Program</td>
+                    <td>: B.Tech - Computer Science and Engineering</td>
+                </tr>
+                <tr>
+                    <td class="label">Semester</td>
+                    <td>: III</td>
+                </tr>
+            </table>
+        </div>
+
+        <table class="grades-table">
+            <thead>
+                <tr>
+                    <th>Subject Code</th>
+                    <th>Subject Name</th>
+                    <th>Grade</th>
+                    <th>Result</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>CS101</td>
+                    <td>Data Structures and Algorithms</td>
+                    <td>O</td>
+                    <td class="result-pass">PASS</td>
+                </tr>
+                <tr>
+                    <td>MA202</td>
+                    <td>Probability and Statistics</td>
+                    <td>A+</td>
+                    <td class="result-pass">PASS</td>
+                </tr>
+                <tr>
+                    <td>EC303</td>
+                    <td>Digital Logic Design</td>
+                    <td>A</td>
+                    <td class="result-pass">PASS</td>
+                </tr>
+                <tr>
+                    <td>CS102</td>
+                    <td>Object Oriented Programming</td>
+                    <td>B+</td>
+                    <td class="result-pass">PASS</td>
+                </tr>
+                <tr>
+                    <td>HS404</td>
+                    <td>Environmental Science</td>
+                    <td>A</td>
+                    <td class="result-pass">PASS</td>
+                </tr>
+                <tr>
+                    <td>CSL11</td>
+                    <td>Data Structures Lab</td>
+                    <td>O</td>
+                    <td class="result-pass">PASS</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="footer">
+            <div>
+                <p><strong>Remarks:</strong> Good Standing</p>
+                <p><strong>Date of Issue:</strong> 02 Sep 2025</p>
+            </div>
+            <div class="signature">
+                <p>_________________________</p>
+                <p>Controller of Examinations</p>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
+
